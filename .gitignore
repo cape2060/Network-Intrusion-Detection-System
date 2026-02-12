@@ -1,2 +1,4 @@
 /MachineLearningCVE
 MachineLearningCSV.zip
+processed_data.csv
+*.pkl
